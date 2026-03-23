@@ -1,0 +1,16 @@
+streamlit
+torch
+transformers
+pillow
+numpy
+pydantic
+boto3
+crewai
+chromadb
+cohere
+tokenizers
+opencv-python
+scikit-learn
+webcolors
+deep-translator
+gTTS
